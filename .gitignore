@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Keys and sensitive files
+**/private.pem
+**/public_key.pem
+found_secret.txt
+brute_output.log
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+
+# Other
+*.env
