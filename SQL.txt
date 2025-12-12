@@ -1,0 +1,16 @@
+Dar permisos a usuarios
+GRANT SELECT, INSERT, UPDATE ON basedatos.tabla TO usuario;
+
+GRANT SELECT ON tienda.productos TO alumno;
+
+GRANT ALL PRIVILEGES ON basedatos.* TO usuario;
+
+GRANT ALL PRIVILEGES ON webgoat.* TO admin;
+
+
+Permisos de administrador
+SQL permisos
+GRANT ALL PRIVILEGES ON *.* TO usuario WITH GRANT OPTION;
+
+Quitar Permisos
+REVOKE INSERT, UPDATE ON basedatos.tabla FROM usuario;
